@@ -1,0 +1,12 @@
+{
+  "notify_on_block": {
+    "description": "拦截非管理员 AI 请求时是否回复一条提示",
+    "type": "bool",
+    "default": false
+  },
+  "notify_message": {
+    "description": "拦截提示文本（仅在“拦截时回复提示”开启时生效）",
+    "type": "string",
+    "default": "仅管理员可以使用 AI 对话。"
+  }
+}

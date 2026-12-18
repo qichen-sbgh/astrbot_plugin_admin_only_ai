@@ -1,0 +1,7 @@
+name: astrbot_plugin_admin_only_ai
+display_name: 仅管理员可用 AI
+short_desc: 只允许管理员发起 AI 对话，其他功能保持开放
+desc: 在 LLM 请求前拦截非管理员的 AI 请求。普通指令、插件命令等非 AI 功能不受影响，支持可选的拦截提示。
+version: v1.0.0
+author: qichen-sbgh
+repo: https://github.com/qichen-sbgh/astrbot_plugin_admin_only_ai
